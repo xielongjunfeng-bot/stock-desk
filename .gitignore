@@ -2,3 +2,6 @@
 src/
 *.plain.html
 plain_*.html
+
+# Claude Code 本机权限设置（可能含本地路径）
+.claude/settings.local.json
